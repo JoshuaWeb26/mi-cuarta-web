@@ -1,0 +1,108 @@
+/* Configuración general de la página */
+body {
+    font-family: Arial, sans-serif;
+    max-width: 800px; /* Limita el ancho de la página para que se vea ordenado */
+    margin: 0 auto;   /* Centra todo el contenido en la pantalla */
+    padding: 20px;
+    line-height: 1.6;
+}
+
+/* --- CLASES DE COLORES --- */
+
+.azul-electrico {
+    color: #0044ff; /* Azul eléctrico */
+}
+
+.celeste {
+    color: #00bfff; /* Color celeste */
+}
+
+.verde {
+    color: #2e8b57; /* Color verde */
+}
+
+/* --- TAMAÑOS Y TIPOGRAFÍAS --- */
+
+h1 {
+    font-size: 2.5rem;
+    text-align: left;
+}
+
+h2 {
+    font-size: 1.8rem;
+    margin-top: 0; /* Alinea el título con la parte superior de la imagen */
+}
+
+p {
+    font-size: 1.1rem;
+}
+
+/* --- ORGANIZACIÓN DE DISEÑO (Estructura de la hoja) --- */
+
+/* Contenedor que pone la imagen y el texto lado a lado */
+.contenedor-dos-columnas {
+    display: flex;
+    gap: 20px;          /* Espacio de separación entre la imagen y el texto */
+    margin: 30px 0;    /* Espacio arriba y abajo de esta sección */
+    align-items: flex-start;
+}
+
+/* Columna de la imagen (ocupa el 40% del ancho) */
+.columna-izquierda {
+    flex: 4;
+}
+
+.columna-izquierda img {
+    width: 100%;       /* Hace que la imagen se adapte al tamaño de su recuadro */
+    height: auto;
+    border: 1px solid #ccc; /* Simula el recuadro que dibujaste */
+    border-radius: 4px;
+}
+
+/* Columna del texto (ocupa el 60% del ancho) */
+.columna-derecha {
+    flex: 6;
+}
+
+/* --- FORMULARIO --- */
+
+form {
+    margin: 40px 0;
+}
+
+form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+/* Caja de texto del email */
+input[type="email"] {
+    width: 250px;
+    padding: 8px;
+    font-size: 1rem;
+    border: 1px solid #000;
+}
+
+/* Botón de enviar personalizado en rojo */
+.boton-rojo {
+    background-color: #ff0000; /* Fondo Rojo */
+    color: white;             /* Texto blanco para que resalte */
+    border: 1px solid #000;
+    padding: 8px 15px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-left: 5px;
+}
+
+.boton-rojo:hover {
+    background-color: #cc0000; /* Un rojo un poco más oscuro al pasar el mouse */
+}
+
+/* --- PIE DE PÁGINA --- */
+
+footer {
+    margin-top: 50px;
+    border-top: 1px solid #eee;
+    padding-top: 10px;
+}
